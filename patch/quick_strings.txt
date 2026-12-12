@@ -1,4 +1,4 @@
-1287
+1290
 qstr_Next_Page Next_Page
 qstr_Game_Rules:^ Game_Rules:^
 qstr_0 0
@@ -1286,3 +1286,6 @@ qstr_Enlisted_as_a_{s5}_in Enlisted_as_a_{s5}_in_the_army_of_{s13}_of_the_{s14}_
 qstr_{s1}_state {s1}_state
 qstr_enemy enemy
 qstr_fdtk_rename_center_prompt 请_输_入_新_的_地_名
+qstr_fdtk_autonomy_name Southwestern_Tribes
+qstr_fdtk_autonomy_join {s1},_{s2}
+qstr_fdtk_autonomy_note {s5}_is_a_group_of_local_autonomous_communities_without_a_common_ruler_or_marshal.^^Walled_centers:_{s8}^^Villages:_{s10}^^Hostile_realms:_{s12}

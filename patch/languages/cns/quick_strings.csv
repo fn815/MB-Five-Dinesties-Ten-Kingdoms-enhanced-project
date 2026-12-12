@@ -123,9 +123,9 @@ qstr_Revengeful|誓 死 复 仇
 qstr_Vengeful|血 债 血 偿 
 qstr_{reg1}|{reg1}
 qstr_{s3}|{s3}
-qstr_{reg61}_{reg58?_{reg|{reg61}{reg58? [{reg58}州 ]}中 心 
+qstr_{reg61}_{reg58?_{reg|{reg61}据 点 ({reg58}未 封)
 qstr_{reg62}_Caravans|{reg62}商 队 
-qstr_{reg60}_{reg59?_{reg|{reg60}{reg59? [{reg59}王 ]}藩 镇 
+qstr_{reg60}_{reg59?_{reg|{reg60}领 主 ({reg59}被 俘)
 qstr_How_will_your_male_v|男 性 封 臣 称 谓 设 定 :
 qstr_How_will_your_female|女 性 封 臣 称 谓 设 定 :
 qstr_Use_the_Titles_Enter|使 用 自 定 义 称 谓 
@@ -1172,3 +1172,6 @@ qstr_Enlisted_as_a_{s5}_in|投 效 {s14}邦 国 {s13}帐 下 任 {s5}
 qstr_{s1}_state|{s1}邦 国 
 qstr_enemy|敌 酋 
 qstr_fdtk_rename_center_prompt|请 输 入 新 的 地 名
+qstr_fdtk_autonomy_name|西 南 诸 蛮
+qstr_fdtk_autonomy_join|{s1}、{s2}
+qstr_fdtk_autonomy_note|{s5}乃 西 南 地 方 诸 部 ， 各 自 治 理 ， 无 共 主 、 统 帅 。^^所 辖 城 池 ： {s8}^^所 辖 村 落 ： {s10}^^敌 对 藩 镇 ： {s12}

@@ -1,163 +1,123 @@
 {
-  "base": "V0.5 release ZIP verified byte-for-byte",
-  "scripts": {
-    "count": 805,
-    "game_start_before": 1016,
-    "game_start_after": 1022,
-    "all_other_scripts_identical": true
+  "version": "0.7",
+  "base": "FDTK_Ruler_Start_v0.6.zip",
+  "modified_scripts": {
+    "game_start": {
+      "old": 1029,
+      "new": 1086
+    },
+    "fdtk_start_as_ruler": {
+      "old": 300,
+      "new": 301
+    },
+    "diplomacy_start_war_between_kingdoms": {
+      "old": 138,
+      "new": 140
+    },
+    "game_get_faction_note": {
+      "old": 240,
+      "new": 298
+    }
   },
-  "villages": [
+  "existing_faction_ids_unchanged": true,
+  "factions": {
+    "old_count": 51,
+    "new_count": 52,
+    "new_id": 51,
+    "name": "西南诸蛮",
+    "internal_name": "fac_local_autonomy",
+    "all_initial_cross_relations_zero": true,
+    "culture_id": 13,
+    "normal_kingdom_range": [
+      23,
+      38
+    ],
+    "normal_formal_war_guard": true,
+    "faction_note_custom_branch": true,
+    "diplomacy_report_unchanged": true
+  },
+  "ruler_start": {
+    "renown": 1000,
+    "full_title_and_short_name_separate": true
+  },
+  "centers": [
     {
-      "village": "p_village_12",
-      "name": "浮梁",
-      "id": 135,
-      "bound_center": "p_castle_20",
-      "center_name": "洪州",
-      "center_id": 97,
-      "lord_slot_after_allocation": -1
+      "name": "温州",
+      "party_id": 70,
+      "faction": "吴越",
+      "bound_center": null,
+      "initial_lord": -1
     },
     {
-      "village": "p_village_28",
-      "name": "合肥",
-      "id": 151,
-      "bound_center": "p_town_23",
-      "center_name": "金陵府",
-      "center_id": 42,
-      "lord_slot_after_allocation": -1
+      "name": "丽水",
+      "party_id": 229,
+      "faction": "吴越",
+      "bound_center": 70,
+      "initial_lord": -1
     },
     {
-      "village": "p_village_5",
-      "name": "狼山",
-      "id": 128,
-      "bound_center": "p_town_3",
-      "center_name": "江都府",
-      "center_id": 23,
-      "lord_slot_after_allocation": -1
+      "name": "临海",
+      "party_id": 133,
+      "faction": "吴越",
+      "bound_center": 70,
+      "initial_lord": -1
     },
     {
-      "village": "p_village_89",
-      "name": "寿春",
-      "old_name": "汝阴",
-      "id": 212,
-      "bound_center": "p_town_23",
-      "center_name": "金陵府",
-      "center_id": 42,
-      "lord_slot_after_allocation": -1
+      "name": "长溪",
+      "party_id": 156,
+      "faction": "闽",
+      "bound_center": 28,
+      "initial_lord": -1
     },
     {
-      "village": "p_village_154",
-      "name": "盱眙",
-      "old_name": "宿迁",
-      "id": 274,
-      "bound_center": "p_town_3",
-      "center_name": "江都府",
-      "center_id": 23,
-      "lord_slot_after_allocation": -1
+      "name": "矩州",
+      "party_id": 103,
+      "faction": "西南诸蛮",
+      "bound_center": null,
+      "initial_lord": -1
+    },
+    {
+      "name": "普宁",
+      "party_id": 211,
+      "faction": "西南诸蛮",
+      "bound_center": 103,
+      "initial_lord": -1
     }
   ],
-  "troops": {
-    "count": 1503,
-    "changed": [
-      [
-        154,
-        "trp_kingdom_4_peasant"
-      ],
-      [
-        155,
-        "trp_kingdom_4_levy"
-      ],
-      [
-        156,
-        "trp_kingdom_4_inf_1"
-      ],
-      [
-        157,
-        "trp_kingdom_4_inf_2"
-      ],
-      [
-        158,
-        "trp_kingdom_4_inf_3"
-      ],
-      [
-        159,
-        "trp_kingdom_4_inf_4"
-      ],
-      [
-        160,
-        "trp_kingdom_4_cav_1"
-      ],
-      [
-        161,
-        "trp_kingdom_4_cav_2"
-      ],
-      [
-        162,
-        "trp_kingdom_4_cav_2_b"
-      ],
-      [
-        163,
-        "trp_kingdom_4_cav_3"
-      ],
-      [
-        164,
-        "trp_kingdom_4_cav_3_b"
-      ],
-      [
-        165,
-        "trp_kingdom_4_archer_1"
-      ],
-      [
-        166,
-        "trp_kingdom_4_archer_2"
-      ],
-      [
-        167,
-        "trp_kingdom_4_archer_2_b"
-      ],
-      [
-        168,
-        "trp_kingdom_4_archer_3"
-      ],
-      [
-        169,
-        "trp_kingdom_4_archer_3_b"
-      ]
-    ],
-    "faction_before": 23,
-    "faction_after": 27
-  },
-  "mission_templates": {
-    "count": 51,
-    "changed": "mst_visit_town_castle",
-    "old_triggers": 18,
-    "new_triggers": 19,
-    "one_shot_ops": 45,
-    "new_spawn_offset_cm": 200,
-    "minimum_original_distance_m": 4
-  },
-  "unchanged_files": [
-    "mission_templates.txt",
-    "dialog_states.txt",
-    "menus.txt",
-    "presentations.txt",
-    "conversation.txt",
-    "quick_strings.txt",
-    "simple_triggers.txt",
-    "troops.txt",
-    "languages/cns/dialogs.csv",
-    "languages/cns/quick_strings.csv"
-  ],
+  "previous_unassigned_villages_retained": true,
+  "new_troops": 0,
   "new_slots": 0,
   "new_globals": 0,
-  "engine_tested": false,
-  "v0.51_changed_files": [
+  "new_quick_strings": 3,
+  "changed_files": [
     "scripts.txt",
-    "parties.txt",
-    "languages/cns/parties.csv",
-    "languages/cns/game_menus.csv"
+    "factions.txt",
+    "quick_strings.txt",
+    "languages/cns/factions.csv",
+    "languages/cns/quick_strings.csv"
   ],
-  "menu_translation": {
-    "before": "以 现 有 君 主 身 份 开 局 … … ",
-    "after": "身 居 君 位 ， 执 掌 一 方 … … "
+  "engine_tested": false,
+  "limitations": [
+    "Player direct hostile actions may still lower relations with the autonomous faction; formal declaration blocked.",
+    "Engine visibility of new faction note and scene/occupation behavior require in-game test.",
+    "Map binding was checked using coordinates and existing initialization; explicitly bound all four villages to avoid distance ambiguity."
+  ],
+  "v1.0": {
+    "random_diplomacy_interval_hours": 168,
+    "daily_treaty_and_war_timers_hours": 24,
+    "additional_NPC_nonaggression_acceptance_per_eligible_check": 0.2,
+    "scripts_count": 805,
+    "modified_script": "randomly_start_war_peace_new",
+    "ops_before_after": [
+      205,
+      207
+    ],
+    "simple_triggers_before_after": [
+      122,
+      123
+    ],
+    "prior_castle_civilian_fix": "merged exact file",
+    "all_scripts_and_simple_trigger_counts_valid": true,
+    "in_game_tested": false
   }
 }
