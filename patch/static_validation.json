@@ -1,0 +1,163 @@
+{
+  "base": "V0.5 release ZIP verified byte-for-byte",
+  "scripts": {
+    "count": 805,
+    "game_start_before": 1016,
+    "game_start_after": 1022,
+    "all_other_scripts_identical": true
+  },
+  "villages": [
+    {
+      "village": "p_village_12",
+      "name": "浮梁",
+      "id": 135,
+      "bound_center": "p_castle_20",
+      "center_name": "洪州",
+      "center_id": 97,
+      "lord_slot_after_allocation": -1
+    },
+    {
+      "village": "p_village_28",
+      "name": "合肥",
+      "id": 151,
+      "bound_center": "p_town_23",
+      "center_name": "金陵府",
+      "center_id": 42,
+      "lord_slot_after_allocation": -1
+    },
+    {
+      "village": "p_village_5",
+      "name": "狼山",
+      "id": 128,
+      "bound_center": "p_town_3",
+      "center_name": "江都府",
+      "center_id": 23,
+      "lord_slot_after_allocation": -1
+    },
+    {
+      "village": "p_village_89",
+      "name": "寿春",
+      "old_name": "汝阴",
+      "id": 212,
+      "bound_center": "p_town_23",
+      "center_name": "金陵府",
+      "center_id": 42,
+      "lord_slot_after_allocation": -1
+    },
+    {
+      "village": "p_village_154",
+      "name": "盱眙",
+      "old_name": "宿迁",
+      "id": 274,
+      "bound_center": "p_town_3",
+      "center_name": "江都府",
+      "center_id": 23,
+      "lord_slot_after_allocation": -1
+    }
+  ],
+  "troops": {
+    "count": 1503,
+    "changed": [
+      [
+        154,
+        "trp_kingdom_4_peasant"
+      ],
+      [
+        155,
+        "trp_kingdom_4_levy"
+      ],
+      [
+        156,
+        "trp_kingdom_4_inf_1"
+      ],
+      [
+        157,
+        "trp_kingdom_4_inf_2"
+      ],
+      [
+        158,
+        "trp_kingdom_4_inf_3"
+      ],
+      [
+        159,
+        "trp_kingdom_4_inf_4"
+      ],
+      [
+        160,
+        "trp_kingdom_4_cav_1"
+      ],
+      [
+        161,
+        "trp_kingdom_4_cav_2"
+      ],
+      [
+        162,
+        "trp_kingdom_4_cav_2_b"
+      ],
+      [
+        163,
+        "trp_kingdom_4_cav_3"
+      ],
+      [
+        164,
+        "trp_kingdom_4_cav_3_b"
+      ],
+      [
+        165,
+        "trp_kingdom_4_archer_1"
+      ],
+      [
+        166,
+        "trp_kingdom_4_archer_2"
+      ],
+      [
+        167,
+        "trp_kingdom_4_archer_2_b"
+      ],
+      [
+        168,
+        "trp_kingdom_4_archer_3"
+      ],
+      [
+        169,
+        "trp_kingdom_4_archer_3_b"
+      ]
+    ],
+    "faction_before": 23,
+    "faction_after": 27
+  },
+  "mission_templates": {
+    "count": 51,
+    "changed": "mst_visit_town_castle",
+    "old_triggers": 18,
+    "new_triggers": 19,
+    "one_shot_ops": 45,
+    "new_spawn_offset_cm": 200,
+    "minimum_original_distance_m": 4
+  },
+  "unchanged_files": [
+    "mission_templates.txt",
+    "dialog_states.txt",
+    "menus.txt",
+    "presentations.txt",
+    "conversation.txt",
+    "quick_strings.txt",
+    "simple_triggers.txt",
+    "troops.txt",
+    "languages/cns/dialogs.csv",
+    "languages/cns/quick_strings.csv"
+  ],
+  "new_slots": 0,
+  "new_globals": 0,
+  "engine_tested": false,
+  "v0.51_changed_files": [
+    "scripts.txt",
+    "parties.txt",
+    "languages/cns/parties.csv",
+    "languages/cns/game_menus.csv"
+  ],
+  "menu_translation": {
+    "before": "以 现 有 君 主 身 份 开 局 … … ",
+    "after": "身 居 君 位 ， 执 掌 一 方 … … "
+  }
+}
